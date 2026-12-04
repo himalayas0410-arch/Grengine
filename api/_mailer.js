@@ -3,7 +3,7 @@ import nodemailer from 'nodemailer';
 const DEFAULT_SMTP_HOST = 'smtp.gmail.com';
 const DEFAULT_SMTP_PORT = 465;
 const DEFAULT_SENDER = 'grindia123@gmail.com';
-const DEFAULT_RECEIVERS = 'grindia123@gmail.com, himanshuagarwal9874@gmail.com';
+const DEFAULT_RECEIVERS = 'grindia123@gmail.com';
 
 /**
  * Escapes HTML special characters to prevent markup injection inside email bodies.
