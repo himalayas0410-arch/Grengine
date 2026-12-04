@@ -31,6 +31,7 @@ export function Quote() {
   };
 
   const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -39,10 +40,11 @@ export function Quote() {
       return;
     }
     setCaptchaError('');
+    setSubmitError('');
     setSubmitting(true);
 
     try {
-      await fetch('/api/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -50,11 +52,17 @@ export function Quote() {
           recaptchaToken: 'verified-interactive-token'
         })
       });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.success) {
+        setSubmitError(data.error || 'Failed to send your inquiry. Please try again or contact us directly.');
+        return;
+      }
+      setSubmitted(true);
     } catch (err) {
-      console.log('Form API info:', err);
+      console.error('Form API error:', err);
+      setSubmitError('Network error while sending your inquiry. Please try again or email us directly.');
     } finally {
       setSubmitting(false);
-      setSubmitted(true);
     }
   };
 
@@ -296,12 +304,20 @@ export function Quote() {
                       )}
                     </div>
 
+                      {submitError && (
+                        <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-xs font-bold text-red-700 flex items-center">
+                          <AlertCircle className="w-4 h-4 mr-2 shrink-0" />
+                          <span>{submitError}</span>
+                        </div>
+                      )}
+
                     <button 
                       type="submit" 
-                      className="w-full py-4 bg-[#EA580C] text-white font-extrabold text-xs uppercase tracking-wider rounded-xl hover:bg-orange-700 transition-colors shadow-lg flex items-center justify-center space-x-2"
+                      disabled={submitting}
+                      className="w-full py-4 bg-[#EA580C] text-white font-extrabold text-xs uppercase tracking-wider rounded-xl hover:bg-orange-700 transition-colors shadow-lg flex items-center justify-center space-x-2 disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                       <Send className="w-4 h-4" />
-                      <span>Submit Inquiry Request</span>
+                      <span>{submitting ? 'Sending Inquiry...' : 'Submit Inquiry Request'}</span>
                     </button>
                   </form>
                 )}
