@@ -21,7 +21,7 @@ export const companyConfig = {
     linkedin: "https://linkedin.com",
     twitter: "https://twitter.com",
     facebook: "https://www.facebook.com/share/17VFoEkaoX/",
-    instagram: "https://www.instagram.com/komodo_engine_parts?igsi=bWp0aHpyankwbDV1",
+    instagram: "https://www.instagram.com/cylinder_blocks_liners?knvt=dWI4eWczNm0wZmVt&utm_source=qr",
     youtube: "https://youtube.com/@komodoengineparts?si=TjZP8wTIZkiIOUaz"
   },
   recaptcha: {
