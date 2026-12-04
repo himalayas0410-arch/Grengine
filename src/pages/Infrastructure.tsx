@@ -225,12 +225,12 @@ export function Infrastructure() {
               </ul>
             </div>
 
-            {/* Right Image with Indian Quality Assurance Mechanical Engineer */}
+            {/* Right Image - Quality Inspection & Measuring */}
             <div className="flex justify-center lg:justify-end">
               <div className="w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-zinc-200 p-2 bg-zinc-50">
                 <img
-                  src="/images/indian_qa_measuring.jpg"
-                  alt="Indian Quality Assurance Mechanical Engineer Measuring Engine Block Bore Gauge"
+                  src="/images/checking.jpeg"
+                  alt="GEE AAR ELECTRO CHEM Quality Assurance Measuring & Inspection"
                   className="w-full h-[450px] object-cover rounded-2xl"
                 />
               </div>

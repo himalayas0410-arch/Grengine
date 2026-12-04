@@ -135,8 +135,8 @@ export function Home() {
             <div className="text-sm sm:text-base md:text-lg font-black text-[#EA580C] mb-3 leading-snug">
               Engineered for Maximum Durability &amp; Heat Dissipation
             </div>
-            <p className="text-zinc-700 text-xs sm:text-sm md:text-base leading-relaxed mb-8 max-w-[440px] font-medium">
-              Headquartered in C-59 Foundary Nagar, Agra, UP, GEE AAR ELECTRO CHEM delivers precision OE-standard engine spare parts for diesel, automotive, and industrial applications.
+            <p className="text-zinc-700 text-xs sm:text-sm md:text-base leading-relaxed mb-7 max-w-[410px] font-medium">
+              Precision OE-grade engine components built for commercial, agricultural, and industrial reliability.
             </p>
             <div className="flex flex-wrap gap-3.5">
               <Link
