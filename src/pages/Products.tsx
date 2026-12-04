@@ -18,7 +18,7 @@ const products = [
     name: 'Cylinder Air Cooled Blocks', 
     category: 'Engine Parts', 
     shortDescription: 'Heavy-duty air-cooled cylinder blocks cast with extended cooling fins for maximum heat exchange under severe continuous duty.', 
-    image: '/images/in_cylinder_liners.jpeg' 
+    image: '/images/cylinder_air_cooled_blocks_main.jpg' 
   },
   { 
     id: '4', 

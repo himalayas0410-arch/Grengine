@@ -15,7 +15,7 @@ const productsGrid = [
   {
     name: 'CYLINDER AIR COOLED BLOCKS',
     desc: 'Air-cooled cylinder blocks cast with extended cooling fins for maximum heat exchange and durability.',
-    img: '/images/in_cylinder_liners.jpeg',
+    img: '/images/cylinder_air_cooled_blocks_main.jpg',
     path: '/products/cylinder-air-cooled-blocks'
   },
   {

@@ -29,7 +29,7 @@ export const MOCK_PRODUCTS: Product[] = [
     shortDescription: 'High-durability air-cooled cylinder blocks engineered for extreme thermal load.',
     description: 'Centrifugally and shell-moulded cylinder air-cooled blocks designed with extended cooling fins for maximum heat exchange and dimensional stability under continuous heavy loads.',
     category: 'Cylinder Air Cooled Blocks',
-    image: '/images/in_cylinder_liners.jpeg',
+    image: '/images/cylinder_air_cooled_blocks_main.jpg',
     applications: ['Agricultural Machinery', 'Diesel Pumpsets', 'Industrial Generators'],
     materials: ['Centrifugally Cast Iron', 'Pearlitic Grey Iron'],
   },
